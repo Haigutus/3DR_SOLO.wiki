@@ -27,9 +27,12 @@
 
 | Name | Description |   |   |
 |---|---|---|---|
-| [MAVLink](https://mavlink.io/en/) | MAVLink is a very lightweight messaging protocol for communicating with drones (and between onboard drone components). |   |   |
+| [MAVLink](https://mavlink.io/en/) | MAVLink is a very lightweight messaging protocol for communicating with drones (and between onboard drone components). Micro Air Vehicle Message Marshalling Library|   |   |
 | [ArduPilto](https://ardupilot.org/) | Autopilot software ran on Pixhawk (GPL), [3DR Version](https://github.com/3drobotics/ardupilot-solo) |   |   |
-| [PX4](https://px4.io/) | Autopilot software ran on Pixhawk (BSD) |   |   |
-| [MAVProxy](https://github.com/ArduPilot/MAVProxy) | Ground satation using MAVLink protocol written in python. |   |   |
+| [MAVProxy](https://github.com/ArduPilot/MAVProxy) | Ground satation using MAVLink protocol written in python using Pymavlink. [3DR Version](https://github.com/3drobotics/MAVProxy)|   |   |
+| [Pymavlink](https://github.com/ArduPilot/pymavlink) | Low level and general purpose MAVLink message processing library, written in Python [3DR Version](https://github.com/3drobotics/pymavlink) |   |   |
+| [DroneKit](https://github.com/ArduPilot/pymavlink) | high level Developers API - implementation of the MAVLink protocol using Pymavlink and supported by ArduPilot, limited support by PX4. [3DR Version](https://github.com/3drobotics/dronekit-python) |   |   |
+| [PX4](https://px4.io/) | Autopilot software ran on Pixhawk (BSD) - Not supported |   |   |
+| [ROS](http://wiki.ros.org/) | high level Developers API - (Robot Operating System) is a general purpose robotics library that can be used with PX4 - Not supported |   |   |
 
 
