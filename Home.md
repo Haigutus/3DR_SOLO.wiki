@@ -25,3 +25,11 @@
 
 ## Software
 
+| Name | Description |   |   |
+|---|---|---|---|
+| [MAVLink](https://mavlink.io/en/) | MAVLink is a very lightweight messaging protocol for communicating with drones (and between onboard drone components). |   |   |
+| [ArduPilto](https://ardupilot.org/) | Autopilot software ran on Pixhawk (GPL), [3DR Version](https://github.com/3drobotics/ardupilot-solo) |   |   |
+| [PX4](https://px4.io/) | Autopilot software ran on Pixhawk (BSD) |   |   |
+| [MAVProxy](https://github.com/ArduPilot/MAVProxy) | Ground satation using MAVLink protocol written in python. |   |   |
+
+
