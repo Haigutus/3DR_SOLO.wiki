@@ -1,5 +1,8 @@
 # Wiki for 3D Solo drone hardware and software
 
+## Sources
+[Solo Development Guide](https://3drobotics.github.io/solodevguide)
+
 ## Hardware
 
 ### Original Hardware
@@ -16,8 +19,8 @@
 | [[Gimbal]] |  |   |   |   |
 | [[Camera]] | GoPro Hero | Supported: GoPro Hero 3+ Black  |   |   |
 | [[Battery]] | LiPo 5.2Ah 16.8V |   |   |   |
-| [[Battery Charger]] | LiPo 5.2Ah 16.8V |   |   |   |
-| [[Remote Battery]] | 16.8V 3.3A |   |   |   |
+| [[Battery Charger]] | 16.8V 3.3A |   |   |   |
+| [[Remote Battery]] |  |   |   |   |
 | [[Remote Charger]] | 8.3V 1.5A |   |   |   |
 
 ## Software
