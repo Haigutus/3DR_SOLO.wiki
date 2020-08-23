@@ -14,8 +14,8 @@
 | [[Companion Computer]] | [[i.MX6]] | i.MX6 running Yocto Linux. The Linux system controls high-level operation of the copter: smart shots, camera and gimbal control, mobile app communication, and accessory interaction are all implemented in this layer. |   |   |
 | [[Controller]] | [[i.MX6]] |   |   |   |
 | [[Autopilot]] | Pixhawk 2.0 | The Pixhawk™ controls flight modes, stabilization, and recovery in the case of an RTL event (return-to-launch). Pixhawk™ communicates over the MAVLink telemetry protocol to both the on-board Linux computer and downstream devices like the Controller and mobile phone Solo apps. |   |   |
-| [[Compass]] |  |   |   |   |
-| [[GPS]] |   |   |   |   |
+| [[Compass]] | Honeywell / HMC 5983 |   |   |   |
+| [[GPS]] | u-blox / NEO-7N |   |   |   |
 | [[Gimbal]] |  |   |   |   |
 | [[Camera]] | GoPro Hero | Supported: HERO 3, 3+ or 4  |   |   |
 | [[Battery]] | LiPo 5.2Ah 16.8V |   |   |   |
