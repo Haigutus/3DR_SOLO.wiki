@@ -17,7 +17,7 @@
 | [[Compass]] |  |   |   |   |
 | [[GPS]] |   |   |   |   |
 | [[Gimbal]] |  |   |   |   |
-| [[Camera]] | GoPro Hero | Supported: GoPro Hero 3+ Black  |   |   |
+| [[Camera]] | GoPro Hero | Supported: HERO 3, 3+ or 4  |   |   |
 | [[Battery]] | LiPo 5.2Ah 16.8V |   |   |   |
 | [[Battery Charger]] | 16.8V 3.3A |   |   |   |
 | [[Remote Battery]] |  |   |   |   |
@@ -35,5 +35,9 @@
 | [STM32 Loader](https://github.com/3drobotics/stm32loader) | Python script which will talk to the STM32 bootloader to upload and download firmware. |
 | [PX4](https://px4.io/) | Autopilot software ran on Pixhawk (BSD) - Not supported |
 | [ROS](http://wiki.ros.org/) | high level Developers API - (Robot Operating System) is a general purpose robotics library that can be used with PX4 - Not supported |
+| [OpenSolo](https://play.google.com/store/apps/details?id=com.o3dr.solo.android&hl=en) | Firmware and Software life after 3DR, developed by community. All open sourced Solo systems including the sololink, shotmanager, Artoo STM32, IMX6, Vagrant VM, and Solo-Builder |
+| [Solo App](https://play.google.com/store/apps/details?id=com.o3dr.solo.android&hl=en) | Original 3DR developed Android and IOS app. Development is discontinued, works only with original Solo FW (OpenSolo is not supported) and does not work with newer Android phones |
+| [Solex App](https://solex-app.com/) | Third party Android App. Works with original FW and with OpenSolo |
+| [SidePilot App](https://sidepilot.net/) | Third party IOS App. Works with original FW and with OpenSolo |
 
 
