@@ -1,0 +1,21 @@
+# Wiki for 3D Solo drone hardware and software
+
+## Hardware
+
+### Original Hardware
+
+[Architecture Overview](https://3drobotics.github.io/solodevguide/concept-architecture.html)
+
+| Name | Hardware | Description |   |   |
+|---|---|---|---|---|
+| Companion Computer | i.MX6 | iMX.6 running Yocto Linux. The Linux system controls high-level operation of the copter: smart shots, camera and gimbal control, mobile app communication, and accessory interaction are all implemented in this layer. |   |   |
+| Controller | i.MX6 |   |   |   |
+| Autopilot | Pixhawk 2.0 | The Pixhawk™ controls flight modes, stabilization, and recovery in the case of an RTL event (return-to-launch). Pixhawk™ communicates over the MAVLink telemetry protocol to both the on-board Linux computer and downstream devices like the Controller and mobile phone Solo apps. |   |   |
+| Compass |  |   |   |   |
+| GPS |   |   |   |   |
+| Gimbal |  |   |   |   |
+| Camera | GoPro Hero 3+ Black |   |   |   |
+| Battery | LiPo 5.2Ah 16.8V |   |   |   |
+
+## Software
+
